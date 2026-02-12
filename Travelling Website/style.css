@@ -1,0 +1,305 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: 'Dongle', sans-serif;
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Header */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color:white;
+    box-shadow: 0 10px 8px rgba(0, 0, 0, 0.1);
+    padding: 5px;
+     position: fixed;
+     width: 100%;
+     z-index: 100;
+   
+}
+
+.logo img {
+    width: 40px;
+    height: auto;
+    margin-left: 20px;
+    margin-top: 10px;
+}
+
+.navbar ul {
+    display: flex;
+    list-style: none;
+}
+
+.navbar ul li {
+    margin-right: 30px;
+}
+
+
+
+.navbar a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 400;
+    font-size: 1.6rem;
+    transition: color 0.3s;
+}
+
+.navbar a:hover {
+    color: #50a;
+}
+
+/* Hero Section */
+.hero {
+    position: relative;  /*  ceil jail ke andr */
+    height: 100vh;
+    overflow: hidden;
+}
+
+.hero-image {
+    position: absolute;/*  ceil ke bahar but main jail ke andr */
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-content {
+    position: absolute;  /*  1,2,3,4  this is used to centered   no matter the size*/
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    color: white;
+    z-index: 1;
+}
+
+.hero-content h1 {
+
+    font-weight: 700;
+    font-size: 4rem;
+    margin-bottom: -20px;
+}
+
+.hero-content p {
+    font-weight: 400;
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+}
+
+.hero-button, .form-button {
+    display: inline-block;
+    background-color: white;
+    color: #333;
+    padding: 12px 30px;
+    text-decoration: none;
+    font-weight: 300;
+    font-size: 1.6rem;
+    border-radius: 50px;
+    transition: background-color 0.3s;
+    text-decoration: none;
+}
+
+.hero-button:hover, .form-button:hover {
+    background-color: rgb(185, 185, 166);
+    color: white;
+}
+
+/* Destinations/Hotels/Activities */
+
+.destinations {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.destinations h2 {
+    font-weight: 700;
+    font-size: 2.4rem;
+    margin-bottom: 40px;
+    background-color: #333;;
+    color: white;
+}
+
+.destination-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.destination-item {
+    text-align: left;
+}
+
+.destination-item .destination-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+}
+
+.destination-item h3 {
+    font-weight: 400;
+    font-size: 2rem;
+    margin: 20px 0 10px;
+    text-align: left;
+}
+
+.destination-item p {
+    font-weight: 400;
+    font-size: 1.4rem;
+    line-height: 1;
+    text-align: left;
+}
+
+/* About */
+.about {
+    padding: 80px 0;
+    text-align: center;
+}
+
+.about h3 {
+   
+    font-weight: 700;
+    font-size: 3rem;
+    margin-bottom: 20px;
+      background-color: #333;;
+    color: white;
+}
+
+.about p {
+    
+    font-weight: 400;
+    font-size: 1.8rem;
+    max-width: 600px;
+    margin: 0 auto 40px;
+    line-height: 1;
+}
+
+
+
+/* Contact */
+.contact {
+    padding: 80px 0;
+    background-color: #f7f7f7;
+    text-align: center;
+}
+
+.contact h2 {
+    font-weight: 700;
+    font-size: 3rem;
+    margin-bottom: 40px;
+      background-color: #333;;
+    color: white;
+
+}
+
+.contact-info p {
+    font-weight: 400;
+    font-size: 1.4rem;
+    margin-bottom: 20px;
+}
+
+.contact-info ul {
+    list-style: none;
+    margin-bottom: 40px;
+}
+
+.contact-info li {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+.contact-info .icon {
+    font-size: 24px;
+    margin-right: 20px;
+    width: 40px;
+}
+
+.contact-info a {
+    font-family: 'Dongle', sans-serif;
+    font-weight: 400;
+    font-size: 1.4rem;
+    color: #333;
+    text-decoration: none;
+}
+
+.contact-form {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group input,
+.form-group textarea {
+    width: 70%;
+    padding: 15px;
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 0 5px rgba(0,0,0,0.1);
+    font-family: 'Dongle', sans-serif;
+    font-size: 1.4rem;
+    font-weight: 400;
+}
+
+.form-group textarea {
+    height: 200px;
+    resize: vertical;
+}
+
+.contact .form-group {
+    margin-bottom: 20px;
+}
+
+/* Footer */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333;
+    color: #fff;
+    padding: 20px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 20px;
+}
+
+.social-icons a {
+    color: white;
+    font-size: 24px;
+    transition: color 0.3s;
+}
+
+.social-icons a:hover {
+    color: red;
+}
+
+footer p {
+    font-family: 'Dongle', sans-serif;
+    font-size: 1.4rem;
+}
+
